@@ -1,0 +1,66 @@
+# macOS / editor noise
+.DS_Store
+._*
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+build/
+dist/
+*.egg-info/
+
+# Local runtime logs and app state
+*.log
+logs/
+run.log
+settings.json
+
+# Datasets, captures, generated results
+dataset*/
+datasets/
+raw_rgbd/
+lerobot_v3/
+data_so101_eye_to_hand*/
+realsense_calibration/data/
+pointcloud_debug_crop/
+vla_eval/
+open_loop/
+outputs/
+results/
+runs/
+wandb/
+
+# Model weights and checkpoints should be downloaded separately.
+# Use Git LFS only if you intentionally want to version large model artifacts.
+pretrained/
+checkpoints/
+*.ckpt
+*.pth
+*.pt
+*.safetensors
+*.onnx
+*.npy
+*.npz
+*.zarr/
+
+# Camera / robot temporary files
+*.bag
+*.hdf5
+*.mp4
+*.avi
+*.mov
+
+# Keep nested upstream repository metadata out of this repo if sources are vendored.
+**/.git/
+**/.git.vendor-backup/

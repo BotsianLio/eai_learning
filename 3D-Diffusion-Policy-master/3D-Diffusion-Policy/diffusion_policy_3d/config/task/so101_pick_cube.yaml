@@ -1,0 +1,26 @@
+name: so101_pick_cube
+
+task_name: pick_cube
+
+shape_meta: &shape_meta
+  obs:
+    point_cloud:
+      shape: [8192, 3]
+      type: point_cloud
+    agent_pos:
+      shape: [6]
+      type: low_dim
+  action:
+    shape: [6]
+
+env_runner: null
+
+dataset:
+  _target_: diffusion_policy_3d.dataset.so101_dataset.SO101Dataset
+  zarr_path: data/so101_pick_cube.zarr
+  horizon: ${horizon}
+  pad_before: ${eval:'${n_obs_steps}-1'}
+  pad_after: ${eval:'${n_action_steps}-1'}
+  seed: 42
+  val_ratio: 0.02
+  max_train_episodes: null
