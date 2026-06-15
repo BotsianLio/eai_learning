@@ -22,29 +22,34 @@ dist/
 
 # Local runtime logs and app state
 *.log
-logs/
+/logs/
 run.log
 settings.json
 
 # Datasets, captures, generated results
-dataset*/
-datasets/
-raw_rgbd/
-lerobot_v3/
-data_so101_eye_to_hand*/
-realsense_calibration/data/
-pointcloud_debug_crop/
-vla_eval/
-open_loop/
-outputs/
-results/
-runs/
-wandb/
+/dataset*/
+/datasets/
+/raw_rgbd/
+/lerobot_v3/
+/data_so101_eye_to_hand*/
+/eai_learning/realsense_calibration/data/
+/pointcloud_debug_crop/
+/vla_eval/
+/open_loop/
+/outputs/
+/results/
+/runs/
+/wandb/
+
+# Vendored LeRobot test/example datasets are not needed by the GUI.
+/lerobot_source/examples/dataset/
+/lerobot_source/tests/datasets/
+/lerobot_source/tests/artifacts/datasets/
 
 # Model weights and checkpoints should be downloaded separately.
 # Use Git LFS only if you intentionally want to version large model artifacts.
-pretrained/
-checkpoints/
+/pretrained/
+/checkpoints/
 *.ckpt
 *.pth
 *.pt
